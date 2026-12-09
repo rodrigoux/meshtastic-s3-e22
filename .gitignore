@@ -1,0 +1,12 @@
+# Ambiente Python / PlatformIO local
+.venv/
+
+# Saidas de compilacao (gere de novo com build.ps1)
+binarios/
+*.log
+
+# Sistema / editor
+Thumbs.db
+.DS_Store
+.vscode/
+__pycache__/
