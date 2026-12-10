@@ -30,7 +30,7 @@ copiam essa pasta para `firmware/variants/esp32s3/diy/` antes de compilar.
 
 ### Clonar o projeto em outro computador
 ```powershell
-git clone --recursive <url-do-repositorio-no-bitbucket> meshtastic-s3-e22
+git clone --recursive https://github.com/<usuario>/meshtastic-s3-e22.git meshtastic-s3-e22
 cd meshtastic-s3-e22
 .\build.ps1
 ```
