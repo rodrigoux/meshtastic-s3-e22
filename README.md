@@ -1,5 +1,7 @@
 # Meshtastic DIY: ESP32-S3 N16R8 + EBYTE E22-900M22S
 
+Repo para uso do Meshtastic com ESP32-S3 e E22.
+
 Nó Meshtastic montado com:
 
 - **ESP32-S3-DevKitC-1 N16R8** (clone com 2 portas USB-C e LED RGB; 16 MB de flash e 8 MB de PSRAM octal)
@@ -223,3 +225,6 @@ A variante fica em `variante/` e não é afetada pela atualização. Se a compil
 - Firmware Meshtastic: https://github.com/meshtastic/firmware
 - Manual EBYTE E22-900M22S: https://manuals.online/ebyte/wireless-module/e22-900m22s/user-manual/14ccs
 - Discussão sobre módulos E22 no Meshtastic: https://github.com/meshtastic/firmware/discussions/3948
+
+## Licença
+GPL-3.0, a mesma do Meshtastic. Veja [LICENSE](LICENSE).
