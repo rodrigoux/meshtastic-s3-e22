@@ -22,7 +22,7 @@ meshtastic-s3-e22/
 ├── upload.ps1                    ← grava o firmware no ESP32
 ├── monitor.ps1                   ← abre o log serial
 ├── comum.ps1                     ← preparação usada pelos 3 scripts acima
-├── firmware/                     ← submódulo git: Meshtastic oficial, fixado na v2.8.3.65961e2
+├── firmware/                     ← submódulo git: Meshtastic oficial, fixado na v2.7.26.54e0d8d (estável)
 ├── .venv/                        ← PlatformIO local (criado automaticamente, fora do git)
 └── binarios/                     ← .bin gerados pelo build (fora do git)
 ```
