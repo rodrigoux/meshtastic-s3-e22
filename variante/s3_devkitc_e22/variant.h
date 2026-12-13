@@ -16,10 +16,12 @@
 // ---------- Botao / tela ----------
 #define BUTTON_PIN 0 // botao BOOT do DevKit
 
-#define HAS_SCREEN 0 // sem display por padrao
-// Para OLED SSD1306 I2C: troque HAS_SCREEN para 1 (ou remova a linha) e descomente:
-// #define I2C_SDA 17
-// #define I2C_SCL 18
+#define HAS_SCREEN 0 // sem display por padrao. Para OLED SSD1306 I2C, remova esta linha.
+
+// Barramento I2C (OLED e sensores). Precisa ficar SEMPRE definido: sem isso o
+// firmware usa os pinos padrao da placa (GPIO 8/9), que sao o BUSY e o RESET do E22.
+#define I2C_SDA 17
+#define I2C_SCL 18
 
 // ---------- GPS (opcional) ----------
 #define HAS_GPS 0

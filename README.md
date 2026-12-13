@@ -203,7 +203,7 @@ pio device monitor -b 115200                 # log
 
 Edite `variante/s3_devkitc_e22/variant.h`. Não edite a cópia dentro de `firmware/`: ela é sobrescrita a cada build.
 
-- **OLED SSD1306:** SDA → GPIO 17, SCL → GPIO 18. Remova `HAS_SCREEN 0` e descomente `I2C_SDA`/`I2C_SCL`.
+- **OLED SSD1306:** SDA → GPIO 17, SCL → GPIO 18. Remova a linha `HAS_SCREEN 0`. O I2C já fica fixo nesses pinos.
 - **GPS:** TX do GPS → GPIO 15, RX do GPS → GPIO 16. Troque para `HAS_GPS 1` e descomente os pinos.
 - **LED RGB da placa:** descomente o bloco `NEOPIXEL` (GPIO 48; em alguns clones é o 38).
 
